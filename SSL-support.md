@@ -10,7 +10,7 @@ First, we generate a keystore for the OrientDB server using `keytool`:
 keytool -genkeypair -alias orientdb -keyalg RSA -keysize 2048 -keystore orientdb.jks
 ```
 
-The command above is very similar to the one shown in the OrientDB documentation. This command will create an `orientdb.jks` file (in the current working directory): this is the keystore (`jks` stands for *Java keystore*) that the server will use. As the Cassandra documentation suggests, **enter the personal details** that the above command asks as Erlang can have problems is everything is left as a default (usually of `Unknown`).
+The command above is very similar to the one shown in the OrientDB documentation. This command will create an `orientdb.jks` file (in the current working directory): this is the keystore (`jks` stands for *Java keystore*) that the server will use. As the Cassandra documentation suggests, **enter the personal details** that the above command asks as Erlang can have problems is everything is left as a default (usually of `Unknown`). Use `password` as the password if you're going to copy the XML configuration below.
 
 After doing this, we have to setup the OrientDB server to use the newly created keystore. First, let's move the keystore inside `config/cert`:
 
